@@ -11,6 +11,8 @@ from utilities.settings_builder import SettingsBuilder
 from utilities.LLMFinetuner import LLMFinetuner
 from utilities.CausalLLMTuner import CausalLLMFinetuner
 
+import utils.transport
+import utils.session
 app = FastAPI()
 hardware_detector = HardwareDetector()
 settings_builder = SettingsBuilder(None, None, None)
